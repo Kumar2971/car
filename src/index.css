@@ -1,3 +1,65 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.animate-gradient {
+    background-size: 200% 200%;
+    animation: gradientMove 12s ease infinite;
+}
+
+body {
+    font-family: 'Inter', 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa 0%, #f3e5f5 100%);
+    color: #222;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 700;
+    color: #1e293b;
+    letter-spacing: 0.02em;
+}
+
+a {
+    color: #10b981;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #6366f1;
+    text-decoration: underline;
+}
+
+button {
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 0.75rem 2rem;
+    background: linear-gradient(90deg, #10b981 0%, #6366f1 100%);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.15);
+}
